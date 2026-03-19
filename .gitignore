@@ -1,0 +1,15 @@
+.venv/
+mlruns/
+.trash/
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+*.pyo
+*.pyd
+*.db
+*.sqlite
+*.log
+*.csv
+*.json
+*.h5
+*.hdf5      

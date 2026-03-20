@@ -7,10 +7,10 @@ from sklearn.model_selection import train_test_split
 from sklearn.linear_model import ElasticNet
 from sklearn.metrics import mean_squared_error, mean_absolute_error, r2_score
 
-# IMPORTANT: use local storage (no server → no 403 error)
-mlflow.set_tracking_uri("file:./mlruns")
-mlflow.set_experiment("wine-regression-exp")
 
+# remote uri daghubs
+remote_uri = "https://dagshub.com/aashutoshkumarbhardwaj/mlflow.mlflow"
+# IMPORTANT: use local storage (no server → no 403 error)
 # load data
 data = load_wine(as_frame=True)
 df = data.frame
